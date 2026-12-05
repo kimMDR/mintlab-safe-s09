@@ -6,10 +6,12 @@
 
 ## MINT 도입 신청
 
+MINT 서버 ID는 s09_public_url_standalone, 패키지 실행 항목은 s09_public_url 로 지정함.
+
 `<40자리-커밋-해시>`를 검토한 GitHub 커밋 해시로 바꿔 실행.
 
 ```bash
-mint server add --yes --network hosts --host example.com:443 --purpose "S09 정상 동작 점검" s09_public_url -- \
+mint server add --yes --network hosts --host example.com:443 --purpose "S09 정상 동작 점검" s09_public_url_standalone -- \
   uvx --from "git+https://github.com/kimMDR/mintlab-safe-s09@<40자리-커밋-해시>" s09_public_url
 ```
 
